@@ -79,6 +79,24 @@ export function ProfileResult({ profile, onReset }: ProfileResultProps) {
             </div>
           )}
 
+          {/* Análise detalhada das teorias */}
+          <div className="space-y-4">
+            <div className="text-center">
+              <h3 className="text-lg font-bold">Análise de conclusão do seu perfil</h3>
+              <p className="text-sm text-muted-foreground">
+                Veja como cada teoria que fundamenta este quiz explica o seu resultado
+              </p>
+            </div>
+            <div className="space-y-3">
+              {profile.theoryAnalysis.map((item) => (
+                <div key={item.theory} className="p-4 border rounded-lg bg-muted/40">
+                  <h4 className="font-semibold mb-1 text-pink-600">{item.theory}</h4>
+                  <p className="text-sm leading-relaxed text-muted-foreground">{item.analysis}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
           {/* Compartilhar resultado */}
           <div className="mt-6 p-4 border rounded-lg">
             <h3 className="font-semibold mb-3 text-center">Compartilhe seu resultado</h3>

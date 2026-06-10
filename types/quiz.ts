@@ -11,6 +11,11 @@ export interface Answer {
   result?: string
 }
 
+export interface TheoryAnalysis {
+  theory: string
+  analysis: string
+}
+
 export interface Profile {
   id: string
   name: string
@@ -20,4 +25,5 @@ export interface Profile {
   locations: string
   symbolicFunction: string
   extraInfo?: string
+  theoryAnalysis: TheoryAnalysis[]
 }
